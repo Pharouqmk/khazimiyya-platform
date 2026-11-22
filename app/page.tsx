@@ -113,19 +113,28 @@ export default function Home() {
               Get in touch
             </p>
 
-            <h2 className="mt-5 text-3xl font-semibold leading-tight md:text-4xl">
+           <h2 className="mt-5 text-3xl font-semibold leading-tight md:text-4xl">
               Have a question about our products?
-            </h2>
+          </h2>
 
             <p className="mt-5 leading-7 text-[#d9e0d6]">
               Contact Khazimiyya for product information, availability and
               general enquiries.
             </p>
+<div className="mt-8 flex flex-col items-center gap-4">
+  <a
+    href="https://wa.me/2348146258930"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center justify-center rounded-full bg-[#d7c69b] px-8 py-4 text-sm font-semibold text-[#203b2b] transition hover:bg-[#e7d9b6]"
+  >
+    Chat with us on WhatsApp
+  </a>
 
-            <p className="mt-8 text-sm text-[#d7c69b]">
-              Contact details will be added after confirmation with the
-              business owner.
-            </p>
+  <p className="text-sm text-[#d7c69b]">
+    +234 814 625 8930
+  </p>
+</div>
           </div>
         </div>
       </section>

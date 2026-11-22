@@ -1,7 +1,7 @@
 import { products } from "../data/products";
 import ProductCard from "./ProductCard";
 
-export default function ProductCatalog() {
+export default function ProductCatalog(): import("react").JSX.Element {
   const publishedProducts = products.filter(
     (product) => product.status === "published"
   );
@@ -23,8 +23,7 @@ export default function ProductCatalog() {
             Product information will be updated as details are confirmed.
           </p>
         </div>
-
-        <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+<div className="mt-12 flex flex-wrap justify-center gap-8">
           {publishedProducts.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
