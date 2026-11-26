@@ -1,6 +1,8 @@
 
 "use client";
+
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 
 const navigationLinks = [
@@ -15,27 +17,29 @@ export default function Header() {
   return (
     <header className="relative z-20 border-b border-[#e6e4d9] bg-[#faf8f1]">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
-        <a
-  href="/"
-  className="flex shrink-0 items-center gap-3"
-  onClick={() => setIsMenuOpen(false)}
->
-  <Image
-    src="/images/branding/khazimiyya-botanical-emblem.png"
-    alt="Khazimiyya botanical emblem"
-    width={56}
-    height={56}
-    priority
-    className="h-12 w-12 object-contain"
-  />
 
-  <span className="text-lg font-bold tracking-tight text-[#243b2b] sm:text-xl">
-    KHAZIMIYYA
-    <span className="mt-1 block text-[9px] font-medium tracking-[0.25em] text-[#78856c]">
-      HERBAL MEDICINE
-    </span>
-  </span>
-</a>
+        {/* Brand logo */}
+        <Link
+          href="/"
+          className="flex shrink-0 items-center gap-3"
+          onClick={() => setIsMenuOpen(false)}
+        >
+          <Image
+            src="/images/branding/khazimiyya-botanical-emblem.png"
+            alt="Khazimiyya botanical emblem"
+            width={56}
+            height={56}
+            priority
+            className="h-12 w-12 object-contain"
+          />
+
+          <span className="text-lg font-bold tracking-tight text-[#243b2b] sm:text-xl">
+            KHAZIMIYYA
+            <span className="mt-1 block text-[9px] font-medium tracking-[0.25em] text-[#78856c]">
+              HERBAL MEDICINE
+            </span>
+          </span>
+        </Link>
 
         {/* Desktop navigation */}
         <nav
