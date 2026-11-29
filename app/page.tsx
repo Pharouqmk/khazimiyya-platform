@@ -1,5 +1,5 @@
-﻿
-import Image from "next/image";
+﻿import Image from "next/image";
+import { Suspense } from "react";
 import Header from "./components/Header";
 import ProductCatalog from "./components/ProductCatalog";
 
@@ -98,8 +98,26 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Product Catalogue */}
-<ProductCatalog />
+     {/* Product Catalogue */}
+<Suspense
+  fallback={
+    <section
+      id="offerings"
+      className="bg-[#f0eee4] px-6 py-24 lg:px-10"
+    >
+      <div className="mx-auto max-w-7xl">
+        <h2 className="text-3xl font-semibold text-[#243b2b]">
+          Our Products
+        </h2>
+        <p className="mt-5 text-[#687267]">
+          Loading our products...
+        </p>
+      </div>
+    </section>
+  }
+>
+  <ProductCatalog />
+</Suspense>
 
 
       {/* Contact */}
